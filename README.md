@@ -13,3 +13,4 @@ This is a classic VS Code theme. It is readable, looks beautiful and cool.
 1. Install this extension.
 2. Go to Preferences > Color Theme.
 3. Select "Classic Theme".
+# classic-vscode-theme
