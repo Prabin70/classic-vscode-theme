@@ -1,0 +1,32 @@
+[
+  {
+    "id": "F1001",
+    "airline": "MaroonAir",
+    "from": "NYC",
+    "to": "LAX",
+    "departTime": "08:00",
+    "arriveTime": "11:00",
+    "price": 199,
+    "date": "2025-11-01"
+  },
+  {
+    "id": "F1002",
+    "airline": "MaroonAir",
+    "from": "NYC",
+    "to": "SFO",
+    "departTime": "09:30",
+    "arriveTime": "12:30",
+    "price": 219,
+    "date": "2025-11-01"
+  },
+  {
+    "id": "F1003",
+    "airline": "MaroonAir",
+    "from": "SFO",
+    "to": "LAX",
+    "departTime": "07:15",
+    "arriveTime": "08:30",
+    "price": 99,
+    "date": "2025-11-03"
+  }
+]
